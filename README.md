@@ -10,7 +10,7 @@ and the open-source tools they depend on. I also build and ship mobile apps.
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td valign="top" width="33%">
 
 **[tr-voice-eval](https://github.com/dorukdumlu/tr-voice-eval)**<br>
 Measurements for Turkish in open-source voice tools: espeak-ng and Piper, NeMo text normalization, Home
@@ -18,7 +18,15 @@ Assistant intents, open LLMs as normalizers, and a check that reads the numbers 
 (it refuses all 20 wrong values from Qwen 2.5 72B).
 
 </td>
-<td valign="top" width="50%">
+<td valign="top" width="33%">
+
+**[tr-tts-norm-bench](https://github.com/dorukdumlu/tr-tts-norm-bench)**<br>
+67 lines a bank or insurer would say, through the open-source Turkish normalizers and four ASR models on 8 kHz
+audio. A debt of 2450.75 TL came out as "iki yüz kırk beş bin"; two of the libraries shipped fixes after it was
+published.
+
+</td>
+<td valign="top" width="33%">
 
 **No Contact Tracker**<br>
 A breakup app built on the no contact rule: a day counter, an SOS button for urge moments, mood check-ins,
@@ -28,6 +36,18 @@ unsent letters.<br>
 </td>
 </tr>
 </table>
+
+**Work**
+
+- **Ipsos**, AI systems engineer (contract), 2025–2026. Sole engineer on an on-prem Turkish telephone-survey agent:
+  FreeSWITCH SIP at 8 kHz, streaming STT, LLM and TTS, barge-in. p95 from final transcript to first audio 0.4 s on
+  pre-recorded lines, 1.1 s when the LLM answers. A 14B LLM ran 120 concurrent sessions on one H100 with no errors.
+  A change shipped only if the correct-data rate went up when an LLM played the respondent from a hidden answer sheet.
+- **Medvix**, co-founder, 2025. Voice agent for fertility clinics (Bahçeci IVF) on LiveKit over SIP; patient data
+  masked on a Jetson inside each clinic before any text left the network. The company was sold in 2025.
+- **MonoApps**, engineer, 2025–. Slide AI for iOS: 60K+ monthly active users in its first 3 months. A data platform
+  built with parallel Claude Code agents, one worktree and PR per task.
+- **Outlier AI**, data engineer, 2024–2025. Data pipelines behind RLHF training and evaluation.
 
 **Contributions to other projects**
 
@@ -39,7 +59,12 @@ unsent letters.<br>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>15.5k stars</sub></td>
-<td><code>open</code> <a href="https://github.com/livekit/agents/pull/8932">#8932</a> fix(tokenize): keep non-English abbreviations in one sentence in blingfire</td>
+<td><code>open</code> <a href="https://github.com/livekit/agents/pull/8932">#8932</a> fix(tokenize): keep non-English abbreviations in one sentence in blingfire<br>
+<code>open</code> <a href="https://github.com/livekit/agents/pull/7282">#7282</a> fix(avatar): restore the previous audio route on AvatarSession.aclose()<br>
+<code>open</code> <a href="https://github.com/livekit/agents/pull/6735">#6735</a> fix(cartesia): narrow aligned_transcript when timestamps unsupported (#6493)<br>
+<code>open</code> <a href="https://github.com/livekit/agents/pull/7101">#7101</a> fix(voice): discard the uncommitted recognition turn on false-interruption resume<br>
+<code>open</code> <a href="https://github.com/livekit/agents/pull/6410">#6410</a> feat(voice): opt-in audio fade-out on interruption (#6165)<br>
+<code>open</code> <a href="https://github.com/livekit/agents/pull/6417">#6417</a> fix(voice): enforce interruption min_duration on STT transcript triggers (#3515)</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/espeak-ng.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/espeak-ng/espeak-ng"><b>espeak-ng/espeak-ng</b></a><br><sub>7.1k stars</sub></td>
@@ -60,6 +85,11 @@ unsent letters.<br>
 <code>merged</code> <a href="https://github.com/wikimedia/sentencex/pull/90">#90</a> Add Turkish: ordinals and abbreviations do not end a sentence</td>
 </tr>
 <tr>
+<td valign="top" width="230"><img src="https://github.com/cartesia-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/cartesia-ai/line"><b>cartesia-ai/line</b></a><br><sub>106 stars</sub></td>
+<td><code>open</code> <a href="https://github.com/cartesia-ai/line/pull/269">#269</a> fix(history): resolve mutation anchors by content across rebuilds<br>
+<code>open</code> <a href="https://github.com/cartesia-ai/line/pull/267">#267</a> fix(history): filter AgentSendCustom from LLM history (#262)</td>
+</tr>
+<tr>
 <td valign="top" width="230"><img src="https://github.com/seslen-tr.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/seslen-tr/turkce-normalize"><b>seslen-tr/turkce-normalize</b></a><br><sub>1 star</sub></td>
 <td><code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/2">#2</a> Yüzde: noktalı ondalık ve sondaki işaret<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/1">#1</a> Para: noktalı ondalık tutar ve tek haneli kuruş</td>
@@ -71,6 +101,8 @@ unsent letters.<br>
 </tr>
 </table>
 <!-- prs:end -->
+
+B.Sc. Industrial Engineering, Yaşar University, 2024 · dorukdumlu@gmail.com
 
 <sub>The table is rewritten every day by [`scripts/prs.py`](scripts/prs.py), the chart by
 [`scripts/chart.py`](scripts/chart.py).</sub>

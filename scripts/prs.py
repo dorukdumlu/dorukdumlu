@@ -2,11 +2,9 @@
 
   GITHUB_TOKEN=... python scripts/prs.py
 
-Pull requests to repositories I do not own: merged ones, and open ones updated in the last 60 days, one row per
-project, projects with more stars first.
+Pull requests to repositories I do not own, merged and open, one row per project, projects with more stars first.
 """
 
-import datetime
 import html
 import json
 import os
@@ -78,8 +76,7 @@ def replace(text: str, name: str, lines: list[str]) -> str:
 
 
 def main() -> None:
-    since = (datetime.date.today() - datetime.timedelta(days=60)).isoformat()
-    prs = search(f"is:pr author:{USER} is:merged") + search(f"is:pr author:{USER} is:open updated:>={since}")
+    prs = search(f"is:pr author:{USER} is:merged") + search(f"is:pr author:{USER} is:open")
     with open(README, encoding="utf-8") as fh:
         text = fh.read()
     text = replace(text, "prs", table(prs))
