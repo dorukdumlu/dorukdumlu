@@ -59,12 +59,8 @@ unsent letters.<br>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>15.5k stars</sub></td>
-<td><code>open</code> <a href="https://github.com/livekit/agents/pull/8932">#8932</a> fix(tokenize): keep non-English abbreviations in one sentence in blingfire<br>
-<code>open</code> <a href="https://github.com/livekit/agents/pull/7282">#7282</a> fix(avatar): restore the previous audio route on AvatarSession.aclose()<br>
-<code>open</code> <a href="https://github.com/livekit/agents/pull/6735">#6735</a> fix(cartesia): narrow aligned_transcript when timestamps unsupported (#6493)<br>
-<code>open</code> <a href="https://github.com/livekit/agents/pull/7101">#7101</a> fix(voice): discard the uncommitted recognition turn on false-interruption resume<br>
-<code>open</code> <a href="https://github.com/livekit/agents/pull/6410">#6410</a> feat(voice): opt-in audio fade-out on interruption (#6165)<br>
-<code>open</code> <a href="https://github.com/livekit/agents/pull/6417">#6417</a> fix(voice): enforce interruption min_duration on STT transcript triggers (#3515)</td>
+<td><code>open</code> <a href="https://github.com/livekit/agents/pull/6735">#6735</a> fix(cartesia): narrow aligned_transcript when timestamps unsupported (#6493)<br>
+<code>open</code> <a href="https://github.com/livekit/agents/pull/8932">#8932</a> fix(tokenize): keep non-English abbreviations in one sentence in blingfire</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/espeak-ng.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/espeak-ng/espeak-ng"><b>espeak-ng/espeak-ng</b></a><br><sub>7.1k stars</sub></td>
