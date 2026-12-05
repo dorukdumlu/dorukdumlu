@@ -37,6 +37,10 @@ unsent letters.<br>
 </tr>
 </table>
 
+**Writing**
+
+- [One dot, three bugs: how a Turkish voice agent says "3."](https://dorukdumlu.github.io/blog/one-dot-three-bugs/): a Turkish ordinal is a number with a dot, and the sentence splitter, the normalizer and the phonemizer each misread it. With audio, measurements and the upstream fixes.
+
 **Work**
 
 - **Ipsos**, AI systems engineer (contract), 2025–2026. Sole engineer on an on-prem Turkish telephone-survey agent:
