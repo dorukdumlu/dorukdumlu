@@ -59,7 +59,8 @@ unsent letters.<br>
 <table>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/pipecat-ai/pipecat"><b>pipecat-ai/pipecat</b></a><br><sub>17.6k stars</sub></td>
-<td><code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/5097">#5097</a> feat(livekit): receive inbound SIP DTMF as InputDTMFFrame</td>
+<td><code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7154">#7154</a> Update sentencex to 1.0.37<br>
+<code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/5097">#5097</a> feat(livekit): receive inbound SIP DTMF as InputDTMFFrame</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>15.5k stars</sub></td>
@@ -69,6 +70,15 @@ unsent letters.<br>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/espeak-ng.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/espeak-ng/espeak-ng"><b>espeak-ng/espeak-ng</b></a><br><sub>7.1k stars</sub></td>
 <td><code>open</code> <a href="https://github.com/espeak-ng/espeak-ng/pull/2724">#2724</a> tr: read ordinal numbers (&quot;3. taksit&quot; -&gt; üçüncü taksit)</td>
+</tr>
+<tr>
+<td valign="top" width="230"><img src="https://github.com/gradio-app.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/gradio-app/fastrtc"><b>gradio-app/fastrtc</b></a><br><sub>4.6k stars</sub></td>
+<td><code>open</code> <a href="https://github.com/gradio-app/fastrtc/pull/455">#455</a> ReplyOnPause: stop the reply when the user starts talking, not when they stop</td>
+</tr>
+<tr>
+<td valign="top" width="230"><img src="https://github.com/idiap.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/idiap/coqui-ai-TTS"><b>idiap/coqui-ai-TTS</b></a><br><sub>2.4k stars</sub></td>
+<td><code>open</code> <a href="https://github.com/idiap/coqui-ai-TTS/pull/627">#627</a> fix(xtts): Turkish sentence-final numbers and decimal commas<br>
+<code>open</code> <a href="https://github.com/idiap/coqui-ai-TTS/pull/626">#626</a> fix(xtts): Turkish I to dotless ı, and stop lowercasing before the tokenizer</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/OHF-Voice.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/OHF-Voice/intents"><b>OHF-Voice/intents</b></a><br><sub>638 stars</sub></td>
