@@ -64,8 +64,12 @@ unsent letters.<br>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>15.5k stars</sub></td>
-<td><code>open</code> <a href="https://github.com/livekit/agents/pull/6735">#6735</a> fix(cartesia): narrow aligned_transcript when timestamps unsupported (#6493)<br>
+<td><code>open</code> <a href="https://github.com/livekit/agents/pull/6735">#6735</a> fix(cartesia): remove the stale four-language word_timestamps warning<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/8932">#8932</a> fix(tokenize): keep non-English abbreviations in one sentence in blingfire</td>
+</tr>
+<tr>
+<td valign="top" width="230"><img src="https://github.com/huggingface.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/huggingface/speech-to-speech"><b>huggingface/speech-to-speech</b></a><br><sub>14k stars</sub></td>
+<td><code>open</code> <a href="https://github.com/huggingface/speech-to-speech/pull/963">#963</a> Keep all currency signs in text sent to TTS</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/espeak-ng.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/espeak-ng/espeak-ng"><b>espeak-ng/espeak-ng</b></a><br><sub>7.1k stars</sub></td>
@@ -81,7 +85,7 @@ unsent letters.<br>
 <code>open</code> <a href="https://github.com/idiap/coqui-ai-TTS/pull/626">#626</a> fix(xtts): Turkish I to dotless ı, and stop lowercasing before the tokenizer</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/OHF-Voice.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/OHF-Voice/intents"><b>OHF-Voice/intents</b></a><br><sub>638 stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/OHF-Voice.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/OHF-Voice/intents"><b>OHF-Voice/intents</b></a><br><sub>639 stars</sub></td>
 <td><code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4378">#4378</a> [tr] Add HassGetCurrentTime sentences<br>
 <code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4383">#4383</a> [TR] HassClimateGetTemperature: read the room temperature, not the HVAC mode</td>
 </tr>
@@ -98,6 +102,10 @@ unsent letters.<br>
 <td valign="top" width="230"><img src="https://github.com/cartesia-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/cartesia-ai/line"><b>cartesia-ai/line</b></a><br><sub>106 stars</sub></td>
 <td><code>open</code> <a href="https://github.com/cartesia-ai/line/pull/269">#269</a> fix(history): resolve mutation anchors by content across rebuilds<br>
 <code>open</code> <a href="https://github.com/cartesia-ai/line/pull/267">#267</a> fix(history): filter AgentSendCustom from LLM history (#262)</td>
+</tr>
+<tr>
+<td valign="top" width="230"><img src="https://github.com/KoljaB.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/KoljaB/stream2sentence"><b>KoljaB/stream2sentence</b></a><br><sub>91 stars</sub></td>
+<td><code>merged</code> <a href="https://github.com/KoljaB/stream2sentence/pull/31">#31</a> Keep Turkish company names and upper-case İ abbreviations in one sentence</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/seslen-tr.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/seslen-tr/turkce-normalize"><b>seslen-tr/turkce-normalize</b></a><br><sub>1 star</sub></td>
