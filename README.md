@@ -49,8 +49,8 @@ unsent letters.<br>
   A change shipped only if the correct-data rate went up when an LLM played the respondent from a hidden answer sheet.
 - **Medvix**, co-founder, 2025. Voice agent for fertility clinics (Bahçeci IVF) on LiveKit over SIP; patient data
   masked on a Jetson inside each clinic before any text left the network. The company was sold in 2025.
-- **MonoApps**, engineer, 2025–. Slide AI for iOS: 60K+ monthly active users in its first 3 months. A data platform
-  built with parallel Claude Code agents, one worktree and PR per task.
+- **No Contact Tracker**, my own app, 2026–. A breakup app on the no contact rule:
+  [App Store](https://apps.apple.com/us/app/id6764056973) · [Google Play](https://play.google.com/store/apps/details?id=com.dorukdumlu.nocontact).
 - **Outlier AI**, data engineer, 2024–2025. Data pipelines behind RLHF training and evaluation.
 
 **Contributions to other projects**
