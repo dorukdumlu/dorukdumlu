@@ -31,7 +31,7 @@ published.
 **No Contact Tracker**<br>
 A breakup app built on the no contact rule: a day counter, an SOS button for urge moments, mood check-ins,
 unsent letters.<br>
-[App Store](https://apps.apple.com/us/app/id6764056973) · [Google Play](https://play.google.com/store/apps/details?id=com.dorukdumlu.nocontact)
+<br><a href="https://apps.apple.com/us/app/id6764056973"><img src="assets/app-store.svg" alt="Download on the App Store" height="36"></a> <a href="https://play.google.com/store/apps/details?id=com.dorukdumlu.nocontact"><img src="assets/google-play.svg" alt="Get it on Google Play" height="36"></a>
 
 </td>
 </tr>
@@ -49,8 +49,7 @@ unsent letters.<br>
   A change shipped only if the correct-data rate went up when an LLM played the respondent from a hidden answer sheet.
 - **Medvix**, co-founder, 2025. Voice agent for fertility clinics (Bahçeci IVF) on LiveKit over SIP; patient data
   masked on a Jetson inside each clinic before any text left the network. The company was sold in 2025.
-- **No Contact Tracker**, my own app, 2026–. A breakup app on the no contact rule:
-  [App Store](https://apps.apple.com/us/app/id6764056973) · [Google Play](https://play.google.com/store/apps/details?id=com.dorukdumlu.nocontact).
+- **No Contact Tracker**, my own app, 2026–. A breakup app on the no contact rule.
 - **Outlier AI**, data engineer, 2024–2025. Data pipelines behind RLHF training and evaluation.
 
 **Contributions to other projects**
