@@ -66,6 +66,7 @@ unsent letters.<br>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>15.5k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/livekit/agents/pull/6735">#6735</a> fix(cartesia): remove the stale four-language word_timestamps warning<br>
+<code>open</code> <a href="https://github.com/livekit/agents/pull/9088">#9088</a> fix(cartesia): keep the space before the first word that differs from the sent text<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/8932">#8932</a> fix(tokenize): keep non-English abbreviations in one sentence in blingfire</td>
 </tr>
 <tr>
