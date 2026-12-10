@@ -64,7 +64,7 @@ unsent letters.<br>
 <code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7258">#7258</a> fix(text): leave amounts in other number formats whole</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>15.5k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>15.6k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/livekit/agents/pull/6735">#6735</a> fix(cartesia): remove the stale four-language word_timestamps warning<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/9088">#9088</a> fix(cartesia): keep the space before the first word that differs from the sent text<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/8932">#8932</a> fix(tokenize): keep non-English abbreviations in one sentence in blingfire</td>
@@ -87,7 +87,7 @@ unsent letters.<br>
 <code>open</code> <a href="https://github.com/idiap/coqui-ai-TTS/pull/626">#626</a> fix(xtts): Turkish I to dotless ı, and stop lowercasing before the tokenizer</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/OHF-Voice.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/OHF-Voice/intents"><b>OHF-Voice/intents</b></a><br><sub>639 stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/OHF-Voice.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/OHF-Voice/intents"><b>OHF-Voice/intents</b></a><br><sub>640 stars</sub></td>
 <td><code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4378">#4378</a> [tr] Add HassGetCurrentTime sentences<br>
 <code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4383">#4383</a> [TR] HassClimateGetTemperature: read the room temperature, not the HVAC mode</td>
 </tr>
@@ -111,11 +111,11 @@ unsent letters.<br>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/seslen-tr.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/seslen-tr/turkce-normalize"><b>seslen-tr/turkce-normalize</b></a><br><sub>1 star</sub></td>
-<td><code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/6">#6</a> Eğik çizgi: karar numarası, 7/24 ve son kullanma tarihi kesir okunmaz<br>
+<td><code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/7">#7</a> Son kullanma tarihi: başı sıfırlı ay ve dört haneli yıl<br>
+<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/6">#6</a> Eğik çizgi: karar numarası, 7/24 ve son kullanma tarihi kesir okunmaz<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/5">#5</a> Para: önde simge ve ölçek birlikte okunur (₺10,7 milyon)<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/2">#2</a> Yüzde: noktalı ondalık ve sondaki işaret<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/1">#1</a> Para: noktalı ondalık tutar ve tek haneli kuruş<br>
-<code>open</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/7">#7</a> Son kullanma tarihi: başı sıfırlı ay ve dört haneli yıl<br>
 <code>open</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/4">#4</a> dogrula(): okunuştaki değerleri kaynaktaki rakamlarla karşılaştırma</td>
 </tr>
 <tr>
