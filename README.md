@@ -57,7 +57,7 @@ unsent letters.<br>
 <!-- prs:start -->
 <table>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/pipecat-ai/pipecat"><b>pipecat-ai/pipecat</b></a><br><sub>17.7k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/pipecat-ai/pipecat"><b>pipecat-ai/pipecat</b></a><br><sub>17.8k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7154">#7154</a> Update sentencex to 1.0.37<br>
 <code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/5097">#5097</a> feat(livekit): receive inbound SIP DTMF as InputDTMFFrame<br>
 <code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7264">#7264</a> fix(text): keep leading zeros of an identifier in expand_numbers<br>
