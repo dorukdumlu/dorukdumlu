@@ -83,11 +83,11 @@ unsent letters.<br>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/idiap.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/idiap/coqui-ai-TTS"><b>idiap/coqui-ai-TTS</b></a><br><sub>2.4k stars</sub></td>
-<td><code>open</code> <a href="https://github.com/idiap/coqui-ai-TTS/pull/627">#627</a> fix(xtts): Turkish sentence-final numbers and decimal commas<br>
-<code>open</code> <a href="https://github.com/idiap/coqui-ai-TTS/pull/626">#626</a> fix(xtts): Turkish I to dotless ı, and stop lowercasing before the tokenizer</td>
+<td><code>merged</code> <a href="https://github.com/idiap/coqui-ai-TTS/pull/626">#626</a> fix(xtts): Turkish I to dotless ı, and stop lowercasing before the tokenizer<br>
+<code>open</code> <a href="https://github.com/idiap/coqui-ai-TTS/pull/627">#627</a> fix(xtts): Turkish sentence-final numbers and decimal commas</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/OHF-Voice.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/OHF-Voice/intents"><b>OHF-Voice/intents</b></a><br><sub>640 stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/OHF-Voice.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/OHF-Voice/intents"><b>OHF-Voice/intents</b></a><br><sub>641 stars</sub></td>
 <td><code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4378">#4378</a> [tr] Add HassGetCurrentTime sentences<br>
 <code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4383">#4383</a> [TR] HassClimateGetTemperature: read the room temperature, not the HVAC mode</td>
 </tr>
