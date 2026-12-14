@@ -66,6 +66,7 @@ unsent letters.<br>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>15.6k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/livekit/agents/pull/6735">#6735</a> fix(cartesia): remove the stale four-language word_timestamps warning<br>
+<code>open</code> <a href="https://github.com/livekit/agents/pull/9195">#9195</a> fix(workflows): confirm a GetDOBTask date that reads both ways in text mode<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/9088">#9088</a> fix(cartesia): keep the space before the first word that differs from the sent text<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/8932">#8932</a> fix(tokenize): keep non-English abbreviations in one sentence in blingfire</td>
 </tr>
@@ -84,15 +85,16 @@ unsent letters.<br>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/idiap.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/idiap/coqui-ai-TTS"><b>idiap/coqui-ai-TTS</b></a><br><sub>2.4k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/idiap/coqui-ai-TTS/pull/626">#626</a> fix(xtts): Turkish I to dotless ı, and stop lowercasing before the tokenizer<br>
+<code>open</code> <a href="https://github.com/idiap/coqui-ai-TTS/pull/640">#640</a> fix(xtts): write Hindi numbers out and read Czech ordinals as cardinals<br>
 <code>open</code> <a href="https://github.com/idiap/coqui-ai-TTS/pull/627">#627</a> fix(xtts): Turkish sentence-final numbers and decimal commas</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/OHF-Voice.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/OHF-Voice/intents"><b>OHF-Voice/intents</b></a><br><sub>641 stars</sub></td>
-<td><code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4378">#4378</a> [tr] Add HassGetCurrentTime sentences<br>
-<code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4383">#4383</a> [TR] HassClimateGetTemperature: read the room temperature, not the HVAC mode</td>
+<td><code>merged</code> <a href="https://github.com/OHF-Voice/intents/pull/4383">#4383</a> [TR] HassClimateGetTemperature: read the room temperature, not the HVAC mode<br>
+<code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4378">#4378</a> [tr] Add HassGetCurrentTime sentences</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/NVIDIA.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/NVIDIA/NeMo-text-processing"><b>NVIDIA/NeMo-text-processing</b></a><br><sub>522 stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/NVIDIA.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/NVIDIA/NeMo-text-processing"><b>NVIDIA/NeMo-text-processing</b></a><br><sub>524 stars</sub></td>
 <td><code>open</code> <a href="https://github.com/NVIDIA/NeMo-text-processing/pull/547">#547</a> Add Turkish text normalization (tr)</td>
 </tr>
 <tr>
