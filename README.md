@@ -57,7 +57,7 @@ unsent letters.<br>
 <!-- prs:start -->
 <table>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/pipecat-ai/pipecat"><b>pipecat-ai/pipecat</b></a><br><sub>17.9k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/pipecat-ai/pipecat"><b>pipecat-ai/pipecat</b></a><br><sub>18k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7154">#7154</a> Update sentencex to 1.0.37<br>
 <code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/5097">#5097</a> feat(livekit): receive inbound SIP DTMF as InputDTMFFrame<br>
 <code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7468">#7468</a> fix(text): keep German ordinal dates in one sentence while text streams in<br>
@@ -65,12 +65,12 @@ unsent letters.<br>
 <code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7258">#7258</a> fix(text): leave amounts in other number formats whole</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/k2-fsa.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/k2-fsa/sherpa-onnx"><b>k2-fsa/sherpa-onnx</b></a><br><sub>16.7k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/k2-fsa.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/k2-fsa/sherpa-onnx"><b>k2-fsa/sherpa-onnx</b></a><br><sub>16.8k stars</sub></td>
 <td><code>open</code> <a href="https://github.com/k2-fsa/sherpa-onnx/pull/4547">#4547</a> Add Turkish text normalization rule FSTs for Piper TTS models<br>
 <code>open</code> <a href="https://github.com/k2-fsa/sherpa-onnx/pull/4543">#4543</a> Add Turkish lexicon generator for Piper TTS models</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>15.8k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>15.9k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/livekit/agents/pull/6735">#6735</a> fix(cartesia): remove the stale four-language word_timestamps warning<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/8932">#8932</a> fix(tokenize): keep non-English abbreviations in one sentence in blingfire<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/9195">#9195</a> fix(workflows): confirm a GetDOBTask date that reads both ways in text mode<br>
