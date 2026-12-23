@@ -105,7 +105,7 @@ unsent letters.<br>
 <code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4378">#4378</a> [tr] Add HassGetCurrentTime sentences</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/NVIDIA.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/NVIDIA/NeMo-text-processing"><b>NVIDIA/NeMo-text-processing</b></a><br><sub>526 stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/NVIDIA.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/NVIDIA/NeMo-text-processing"><b>NVIDIA/NeMo-text-processing</b></a><br><sub>525 stars</sub></td>
 <td><code>open</code> <a href="https://github.com/NVIDIA/NeMo-text-processing/pull/547">#547</a> Add Turkish text normalization (tr)</td>
 </tr>
 <tr>
