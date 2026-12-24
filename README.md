@@ -65,7 +65,7 @@ unsent letters.<br>
 <code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7258">#7258</a> fix(text): leave amounts in other number formats whole</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/k2-fsa.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/k2-fsa/sherpa-onnx"><b>k2-fsa/sherpa-onnx</b></a><br><sub>16.8k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/k2-fsa.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/k2-fsa/sherpa-onnx"><b>k2-fsa/sherpa-onnx</b></a><br><sub>16.9k stars</sub></td>
 <td><code>open</code> <a href="https://github.com/k2-fsa/sherpa-onnx/pull/4547">#4547</a> Add Turkish text normalization rule FSTs for Piper TTS models<br>
 <code>open</code> <a href="https://github.com/k2-fsa/sherpa-onnx/pull/4543">#4543</a> Add Turkish lexicon generator for Piper TTS models</td>
 </tr>
@@ -123,6 +123,11 @@ unsent letters.<br>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/KoljaB.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/KoljaB/stream2sentence"><b>KoljaB/stream2sentence</b></a><br><sub>93 stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/KoljaB/stream2sentence/pull/31">#31</a> Keep Turkish company names and upper-case İ abbreviations in one sentence</td>
+</tr>
+<tr>
+<td valign="top" width="230"><img src="https://github.com/davehorton.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/davehorton/node-esl"><b>davehorton/node-esl</b></a><br><sub>2 stars</sub></td>
+<td><code>open</code> <a href="https://github.com/davehorton/node-esl/pull/5">#5</a> fix: keep header values that decodeURIComponent cannot decode<br>
+<code>open</code> <a href="https://github.com/davehorton/node-esl/pull/6">#6</a> fix: queue the connect reply so later replies reach their own callbacks</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/seslen-tr.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/seslen-tr/turkce-normalize"><b>seslen-tr/turkce-normalize</b></a><br><sub>1 star</sub></td>
