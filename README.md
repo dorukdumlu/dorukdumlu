@@ -57,7 +57,7 @@ unsent letters.<br>
 <!-- prs:start -->
 <table>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/pipecat-ai/pipecat"><b>pipecat-ai/pipecat</b></a><br><sub>18.1k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/pipecat-ai/pipecat"><b>pipecat-ai/pipecat</b></a><br><sub>18.2k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7154">#7154</a> Update sentencex to 1.0.37<br>
 <code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/5097">#5097</a> feat(livekit): receive inbound SIP DTMF as InputDTMFFrame<br>
 <code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7468">#7468</a> fix(text): keep German ordinal dates in one sentence while text streams in<br>
@@ -131,12 +131,12 @@ unsent letters.<br>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/seslen-tr.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/seslen-tr/turkce-normalize"><b>seslen-tr/turkce-normalize</b></a><br><sub>1 star</sub></td>
-<td><code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/7">#7</a> Son kullanma tarihi: başı sıfırlı ay ve dört haneli yıl<br>
+<td><code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/4">#4</a> dogrula(): okunuştaki değerleri kaynaktaki rakamlarla karşılaştırma<br>
+<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/7">#7</a> Son kullanma tarihi: başı sıfırlı ay ve dört haneli yıl<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/6">#6</a> Eğik çizgi: karar numarası, 7/24 ve son kullanma tarihi kesir okunmaz<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/5">#5</a> Para: önde simge ve ölçek birlikte okunur (₺10,7 milyon)<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/2">#2</a> Yüzde: noktalı ondalık ve sondaki işaret<br>
-<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/1">#1</a> Para: noktalı ondalık tutar ve tek haneli kuruş<br>
-<code>open</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/4">#4</a> dogrula(): okunuştaki değerleri kaynaktaki rakamlarla karşılaştırma</td>
+<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/1">#1</a> Para: noktalı ondalık tutar ve tek haneli kuruş</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/seslen-tr.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/seslen-tr/turkce-tts-sinav"><b>seslen-tr/turkce-tts-sinav</b></a><br><sub>1 star</sub></td>
