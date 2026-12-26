@@ -131,7 +131,8 @@ unsent letters.<br>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/seslen-tr.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/seslen-tr/turkce-normalize"><b>seslen-tr/turkce-normalize</b></a><br><sub>1 star</sub></td>
-<td><code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/4">#4</a> dogrula(): okunuştaki değerleri kaynaktaki rakamlarla karşılaştırma<br>
+<td><code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/8">#8</a> dogrula(): açık sıra sayısı sıra ekiyle söylenmeli<br>
+<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/4">#4</a> dogrula(): okunuştaki değerleri kaynaktaki rakamlarla karşılaştırma<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/7">#7</a> Son kullanma tarihi: başı sıfırlı ay ve dört haneli yıl<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/6">#6</a> Eğik çizgi: karar numarası, 7/24 ve son kullanma tarihi kesir okunmaz<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/5">#5</a> Para: önde simge ve ölçek birlikte okunur (₺10,7 milyon)<br>
