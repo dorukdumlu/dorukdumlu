@@ -70,7 +70,7 @@ unsent letters.<br>
 <code>open</code> <a href="https://github.com/k2-fsa/sherpa-onnx/pull/4543">#4543</a> Add Turkish lexicon generator for Piper TTS models</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>16k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>16.1k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/livekit/agents/pull/6735">#6735</a> fix(cartesia): remove the stale four-language word_timestamps warning<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/8932">#8932</a> fix(tokenize): keep non-English abbreviations in one sentence in blingfire<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/9195">#9195</a> fix(workflows): confirm a GetDOBTask date that reads both ways in text mode<br>
@@ -131,7 +131,8 @@ unsent letters.<br>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/seslen-tr.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/seslen-tr/turkce-normalize"><b>seslen-tr/turkce-normalize</b></a><br><sub>1 star</sub></td>
-<td><code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/8">#8</a> dogrula(): açık sıra sayısı sıra ekiyle söylenmeli<br>
+<td><code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/9">#9</a> Sıra sayısı: &quot;7.sınıf&quot;, &quot;3.sü&quot;, &quot;1., 2. ve 3.&quot;, &quot;5.-8. sıra&quot; yazımları<br>
+<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/8">#8</a> dogrula(): açık sıra sayısı sıra ekiyle söylenmeli<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/4">#4</a> dogrula(): okunuştaki değerleri kaynaktaki rakamlarla karşılaştırma<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/7">#7</a> Son kullanma tarihi: başı sıfırlı ay ve dört haneli yıl<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/6">#6</a> Eğik çizgi: karar numarası, 7/24 ve son kullanma tarihi kesir okunmaz<br>
