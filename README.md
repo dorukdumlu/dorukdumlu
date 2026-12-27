@@ -1,7 +1,10 @@
 ### Doruk Dumlu
 
-Istanbul. I work on Turkish speech: how voice agents and TTS read numbers, dates, amounts and abbreviations,
-and the open-source tools they depend on. I also build and ship mobile apps.
+Voice AI engineer in Istanbul. I built Ipsos's Turkish phone-survey agent alone, from the SIP trunk to the SPSS file, and took
+it to production. I measure and fix how open-source voice tools read Turkish numbers, dates and amounts. I also build and
+ship mobile apps.
+
+**[dorukdumlu.com](https://dorukdumlu.com)** · [Case study: the phone-survey agent](https://dorukdumlu.com/work/phone-survey-agent/) · [Writing](https://dorukdumlu.com/blog/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tn-dark.svg">
@@ -37,18 +40,28 @@ unsent letters.<br>
 </tr>
 </table>
 
+Also: [santral-numbers](https://github.com/dorukdumlu/santral-numbers), how often eight speech recognizers get a whole number right on
+Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cevap), a reader for short spoken answers with rules and no model.
+
 **Writing**
 
-- [One dot, three bugs: how a Turkish voice agent says "3."](https://dorukdumlu.github.io/blog/one-dot-three-bugs/): a Turkish ordinal is a number with a dot, and the sentence splitter, the normalizer and the phonemizer each misread it. With audio, measurements and the upstream fixes.
+- [A cough should not confirm a payment. A speech gate keeps it out at half the wait of Google's endpoint](https://dorukdumlu.com/blog/asr-nonspeech-streaming/)
+- [Ğ is two bytes: how one caller's name could drop another call's hangup](https://dorukdumlu.com/blog/esl-content-length-bytes/)
+- [ElevenLabs Flash read 23 of 67 Turkish banking lines right. With one setting, 64](https://dorukdumlu.com/blog/tts-numbers/)
+- [One dot, three bugs: how a Turkish voice agent says "3."](https://dorukdumlu.com/blog/one-dot-three-bugs/)
+
+[All posts](https://dorukdumlu.com/blog/)
 
 **Work**
 
-- **Ipsos**, AI systems engineer (contract), 2025–2026. Sole engineer on an on-prem Turkish telephone-survey agent:
+- **Ipsos**, AI systems engineer (contract), 2025–2026. Built its Turkish phone-survey agent alone and took it to production:
   FreeSWITCH SIP at 8 kHz, streaming STT, LLM and TTS, barge-in. p95 from final transcript to first audio 0.4 s on
-  pre-recorded lines, 1.1 s when the LLM answers. A 14B LLM ran 120 concurrent sessions on one H100 with no errors.
+  pre-recorded lines, 1.1 s when the LLM answers. In a parallel on-prem GPU track, a 14B LLM ran 120 concurrent sessions
+  on one H100 with no errors.
   A change shipped only if the correct-data rate went up when an LLM played the respondent from a hidden answer sheet.
-- **Medvix**, co-founder, 2025. Voice agent for fertility clinics (Bahçeci IVF) on LiveKit over SIP; patient data
-  masked on a Jetson inside each clinic before any text left the network. The company was sold in 2025.
+- **Medvix**, co-founder, 2025. Voice and chat agents for fertility clinics, in production at Bahçeci IVF: 25K+ call
+  minutes a month. LiveKit over SIP, with layered patient-data defence: Presidio masking, constrained decoding, output
+  validation and an NVIDIA Jetson gateway in each clinic. The company was sold in 2025.
 - **No Contact Tracker**, my own app, 2026–. A breakup app on the no contact rule.
 - **Outlier AI**, data engineer, 2024–2025. Data pipelines behind RLHF training and evaluation.
 
