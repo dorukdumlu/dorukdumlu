@@ -73,21 +73,21 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <td valign="top" width="230"><img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/pipecat-ai/pipecat"><b>pipecat-ai/pipecat</b></a><br><sub>18.2k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7154">#7154</a> Update sentencex to 1.0.37<br>
 <code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/5097">#5097</a> feat(livekit): receive inbound SIP DTMF as InputDTMFFrame<br>
-<code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7468">#7468</a> fix(text): keep German ordinal dates in one sentence while text streams in<br>
-<code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7264">#7264</a> fix(text): keep leading zeros of an identifier in expand_numbers<br>
-<code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7258">#7258</a> fix(text): leave amounts in other number formats whole</td>
+<code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7722">#7722</a> Read Turkish day-first dates without a &quot;tarih&quot; cue<br>
+<code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7258">#7258</a> fix(text): leave amounts in other number formats whole<br>
+<code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7468">#7468</a> fix(text): keep German ordinal dates in one sentence while text streams in</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/k2-fsa.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/k2-fsa/sherpa-onnx"><b>k2-fsa/sherpa-onnx</b></a><br><sub>16.9k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/k2-fsa.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/k2-fsa/sherpa-onnx"><b>k2-fsa/sherpa-onnx</b></a><br><sub>17k stars</sub></td>
 <td><code>open</code> <a href="https://github.com/k2-fsa/sherpa-onnx/pull/4547">#4547</a> Add Turkish text normalization rule FSTs for Piper TTS models<br>
 <code>open</code> <a href="https://github.com/k2-fsa/sherpa-onnx/pull/4543">#4543</a> Add Turkish lexicon generator for Piper TTS models</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>16.1k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/livekit/agents/pull/6735">#6735</a> fix(cartesia): remove the stale four-language word_timestamps warning<br>
+<code>open</code> <a href="https://github.com/livekit/agents/pull/9088">#9088</a> fix(cartesia): keep the space before the first word that differs from the sent text<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/8932">#8932</a> fix(tokenize): keep non-English abbreviations in one sentence in blingfire<br>
-<code>open</code> <a href="https://github.com/livekit/agents/pull/9195">#9195</a> fix(workflows): confirm a GetDOBTask date that reads both ways in text mode<br>
-<code>open</code> <a href="https://github.com/livekit/agents/pull/9088">#9088</a> fix(cartesia): keep the space before the first word that differs from the sent text</td>
+<code>open</code> <a href="https://github.com/livekit/agents/pull/9195">#9195</a> fix(workflows): confirm a GetDOBTask date that reads both ways in text mode</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/huggingface.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/huggingface/speech-to-speech"><b>huggingface/speech-to-speech</b></a><br><sub>14k stars</sub></td>
@@ -112,7 +112,7 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <code>open</code> <a href="https://github.com/idiap/coqui-ai-TTS/pull/627">#627</a> fix(xtts): Turkish sentence-final numbers and decimal commas</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/OHF-Voice.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/OHF-Voice/intents"><b>OHF-Voice/intents</b></a><br><sub>641 stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/OHF-Voice.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/OHF-Voice/intents"><b>OHF-Voice/intents</b></a><br><sub>640 stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/OHF-Voice/intents/pull/4383">#4383</a> [TR] HassClimateGetTemperature: read the room temperature, not the HVAC mode<br>
 <code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4450">#4450</a> [tr] Add HassGetCurrentDate sentences<br>
 <code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4378">#4378</a> [tr] Add HassGetCurrentTime sentences</td>
@@ -138,20 +138,28 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <td><code>merged</code> <a href="https://github.com/KoljaB/stream2sentence/pull/31">#31</a> Keep Turkish company names and upper-case İ abbreviations in one sentence</td>
 </tr>
 <tr>
+<td valign="top" width="230"><img src="https://github.com/huggingface.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/huggingface/open-tts-leaderboard"><b>huggingface/open-tts-leaderboard</b></a><br><sub>27 stars</sub></td>
+<td><code>open</code> <a href="https://github.com/huggingface/open-tts-leaderboard/pull/117">#117</a> Transcribe Turkish with Whisper-large-v3 and add Turkish normalizer rules</td>
+</tr>
+<tr>
 <td valign="top" width="230"><img src="https://github.com/davehorton.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/davehorton/node-esl"><b>davehorton/node-esl</b></a><br><sub>2 stars</sub></td>
 <td><code>open</code> <a href="https://github.com/davehorton/node-esl/pull/5">#5</a> fix: keep header values that decodeURIComponent cannot decode<br>
 <code>open</code> <a href="https://github.com/davehorton/node-esl/pull/6">#6</a> fix: queue the connect reply so later replies reach their own callbacks</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/seslen-tr.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/seslen-tr/turkce-normalize"><b>seslen-tr/turkce-normalize</b></a><br><sub>1 star</sub></td>
-<td><code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/9">#9</a> Sıra sayısı: &quot;7.sınıf&quot;, &quot;3.sü&quot;, &quot;1., 2. ve 3.&quot;, &quot;5.-8. sıra&quot; yazımları<br>
+<td><code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/12">#12</a> Büyük harften önceki açık sıra sayısı: &quot;3. Lig&#x27;de&quot;, &quot;5. Asliye Hukuk Mahkemesinde&quot;<br>
+<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/11">#11</a> Cümle sonundaki sayı sıra sayısı okunmasın: &quot;yüzde 31. İSKİ&quot;, &quot;sayısı 8. Dr. Ali&quot;<br>
+<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/10">#10</a> Ekli eksi sayı: &quot;Hava -5&#x27;e düştü&quot;, &quot;-2 nci kat&quot; okunuşunda eksi düşmesin<br>
+<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/9">#9</a> Sıra sayısı: &quot;7.sınıf&quot;, &quot;3.sü&quot;, &quot;1., 2. ve 3.&quot;, &quot;5.-8. sıra&quot; yazımları<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/8">#8</a> dogrula(): açık sıra sayısı sıra ekiyle söylenmeli<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/4">#4</a> dogrula(): okunuştaki değerleri kaynaktaki rakamlarla karşılaştırma<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/7">#7</a> Son kullanma tarihi: başı sıfırlı ay ve dört haneli yıl<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/6">#6</a> Eğik çizgi: karar numarası, 7/24 ve son kullanma tarihi kesir okunmaz<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/5">#5</a> Para: önde simge ve ölçek birlikte okunur (₺10,7 milyon)<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/2">#2</a> Yüzde: noktalı ondalık ve sondaki işaret<br>
-<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/1">#1</a> Para: noktalı ondalık tutar ve tek haneli kuruş</td>
+<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/1">#1</a> Para: noktalı ondalık tutar ve tek haneli kuruş<br>
+<code>open</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/13">#13</a> TRY, TL gibi okunur: &quot;3.250,50 TRY&quot;, &quot;100 TRY&#x27;den&quot;, &quot;USD/TRY&quot;</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/seslen-tr.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/seslen-tr/turkce-tts-sinav"><b>seslen-tr/turkce-tts-sinav</b></a><br><sub>1 star</sub></td>
