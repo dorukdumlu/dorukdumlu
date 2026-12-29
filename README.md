@@ -70,7 +70,7 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <!-- prs:start -->
 <table>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/pipecat-ai/pipecat"><b>pipecat-ai/pipecat</b></a><br><sub>18.2k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/pipecat-ai/pipecat"><b>pipecat-ai/pipecat</b></a><br><sub>18.3k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7154">#7154</a> Update sentencex to 1.0.37<br>
 <code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/5097">#5097</a> feat(livekit): receive inbound SIP DTMF as InputDTMFFrame<br>
 <code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7722">#7722</a> Read Turkish day-first dates without a &quot;tarih&quot; cue<br>
@@ -118,7 +118,7 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4378">#4378</a> [tr] Add HassGetCurrentTime sentences</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/NVIDIA.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/NVIDIA/NeMo-text-processing"><b>NVIDIA/NeMo-text-processing</b></a><br><sub>525 stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/NVIDIA.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/NVIDIA/NeMo-text-processing"><b>NVIDIA/NeMo-text-processing</b></a><br><sub>526 stars</sub></td>
 <td><code>open</code> <a href="https://github.com/NVIDIA/NeMo-text-processing/pull/547">#547</a> Add Turkish text normalization (tr)</td>
 </tr>
 <tr>
@@ -148,7 +148,8 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/seslen-tr.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/seslen-tr/turkce-normalize"><b>seslen-tr/turkce-normalize</b></a><br><sub>1 star</sub></td>
-<td><code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/12">#12</a> Büyük harften önceki açık sıra sayısı: &quot;3. Lig&#x27;de&quot;, &quot;5. Asliye Hukuk Mahkemesinde&quot;<br>
+<td><code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/13">#13</a> TRY, TL gibi okunur: &quot;3.250,50 TRY&quot;, &quot;100 TRY&#x27;den&quot;, &quot;USD/TRY&quot;<br>
+<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/12">#12</a> Büyük harften önceki açık sıra sayısı: &quot;3. Lig&#x27;de&quot;, &quot;5. Asliye Hukuk Mahkemesinde&quot;<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/11">#11</a> Cümle sonundaki sayı sıra sayısı okunmasın: &quot;yüzde 31. İSKİ&quot;, &quot;sayısı 8. Dr. Ali&quot;<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/10">#10</a> Ekli eksi sayı: &quot;Hava -5&#x27;e düştü&quot;, &quot;-2 nci kat&quot; okunuşunda eksi düşmesin<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/9">#9</a> Sıra sayısı: &quot;7.sınıf&quot;, &quot;3.sü&quot;, &quot;1., 2. ve 3.&quot;, &quot;5.-8. sıra&quot; yazımları<br>
@@ -158,8 +159,7 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/6">#6</a> Eğik çizgi: karar numarası, 7/24 ve son kullanma tarihi kesir okunmaz<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/5">#5</a> Para: önde simge ve ölçek birlikte okunur (₺10,7 milyon)<br>
 <code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/2">#2</a> Yüzde: noktalı ondalık ve sondaki işaret<br>
-<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/1">#1</a> Para: noktalı ondalık tutar ve tek haneli kuruş<br>
-<code>open</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/13">#13</a> TRY, TL gibi okunur: &quot;3.250,50 TRY&quot;, &quot;100 TRY&#x27;den&quot;, &quot;USD/TRY&quot;</td>
+<code>merged</code> <a href="https://github.com/seslen-tr/turkce-normalize/pull/1">#1</a> Para: noktalı ondalık tutar ve tek haneli kuruş</td>
 </tr>
 <tr>
 <td valign="top" width="230"><img src="https://github.com/seslen-tr.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/seslen-tr/turkce-tts-sinav"><b>seslen-tr/turkce-tts-sinav</b></a><br><sub>1 star</sub></td>
