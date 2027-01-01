@@ -73,6 +73,7 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <td valign="top" width="230"><img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/pipecat-ai/pipecat"><b>pipecat-ai/pipecat</b></a><br><sub>18.3k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7154">#7154</a> Update sentencex to 1.0.37<br>
 <code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/5097">#5097</a> feat(livekit): receive inbound SIP DTMF as InputDTMFFrame<br>
+<code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7819">#7819</a> Notice a dead STT websocket within seconds instead of 20 to 40<br>
 <code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7722">#7722</a> Read Turkish day-first dates without a &quot;tarih&quot; cue<br>
 <code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7258">#7258</a> fix(text): leave amounts in other number formats whole<br>
 <code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7468">#7468</a> fix(text): keep German ordinal dates in one sentence while text streams in</td>
@@ -83,14 +84,14 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <code>open</code> <a href="https://github.com/k2-fsa/sherpa-onnx/pull/4543">#4543</a> Add Turkish lexicon generator for Piper TTS models</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>16.1k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/livekit/agents"><b>livekit/agents</b></a><br><sub>16.2k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/livekit/agents/pull/6735">#6735</a> fix(cartesia): remove the stale four-language word_timestamps warning<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/9088">#9088</a> fix(cartesia): keep the space before the first word that differs from the sent text<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/8932">#8932</a> fix(tokenize): keep non-English abbreviations in one sentence in blingfire<br>
 <code>open</code> <a href="https://github.com/livekit/agents/pull/9195">#9195</a> fix(workflows): confirm a GetDOBTask date that reads both ways in text mode</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/huggingface.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/huggingface/speech-to-speech"><b>huggingface/speech-to-speech</b></a><br><sub>14.3k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/huggingface.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/huggingface/speech-to-speech"><b>huggingface/speech-to-speech</b></a><br><sub>14.5k stars</sub></td>
 <td><code>open</code> <a href="https://github.com/huggingface/speech-to-speech/pull/963">#963</a> Keep all currency signs in text sent to TTS</td>
 </tr>
 <tr>
@@ -118,7 +119,7 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <code>open</code> <a href="https://github.com/OHF-Voice/intents/pull/4378">#4378</a> [tr] Add HassGetCurrentTime sentences</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/NVIDIA.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/NVIDIA/NeMo-text-processing"><b>NVIDIA/NeMo-text-processing</b></a><br><sub>526 stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/NVIDIA.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/NVIDIA/NeMo-text-processing"><b>NVIDIA/NeMo-text-processing</b></a><br><sub>528 stars</sub></td>
 <td><code>open</code> <a href="https://github.com/NVIDIA/NeMo-text-processing/pull/547">#547</a> Add Turkish text normalization (tr)</td>
 </tr>
 <tr>
@@ -138,7 +139,7 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <td><code>merged</code> <a href="https://github.com/KoljaB/stream2sentence/pull/31">#31</a> Keep Turkish company names and upper-case İ abbreviations in one sentence</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/huggingface.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/huggingface/open-tts-leaderboard"><b>huggingface/open-tts-leaderboard</b></a><br><sub>27 stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/huggingface.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/huggingface/open-tts-leaderboard"><b>huggingface/open-tts-leaderboard</b></a><br><sub>28 stars</sub></td>
 <td><code>open</code> <a href="https://github.com/huggingface/open-tts-leaderboard/pull/117">#117</a> Transcribe Turkish with Whisper-large-v3 and add Turkish normalizer rules</td>
 </tr>
 <tr>
