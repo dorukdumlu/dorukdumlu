@@ -70,10 +70,10 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <!-- prs:start -->
 <table>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/pipecat-ai/pipecat"><b>pipecat-ai/pipecat</b></a><br><sub>18.3k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/pipecat-ai/pipecat"><b>pipecat-ai/pipecat</b></a><br><sub>18.4k stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7154">#7154</a> Update sentencex to 1.0.37<br>
 <code>merged</code> <a href="https://github.com/pipecat-ai/pipecat/pull/5097">#5097</a> feat(livekit): receive inbound SIP DTMF as InputDTMFFrame<br>
-<code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7819">#7819</a> Notice a dead STT websocket within seconds instead of 20 to 40<br>
+<code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7819">#7819</a> Notice a dead STT websocket after 6 seconds of silence<br>
 <code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7722">#7722</a> Read Turkish day-first dates without a &quot;tarih&quot; cue<br>
 <code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7258">#7258</a> fix(text): leave amounts in other number formats whole<br>
 <code>open</code> <a href="https://github.com/pipecat-ai/pipecat/pull/7468">#7468</a> fix(text): keep German ordinal dates in one sentence while text streams in</td>
@@ -91,7 +91,7 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <code>open</code> <a href="https://github.com/livekit/agents/pull/9195">#9195</a> fix(workflows): confirm a GetDOBTask date that reads both ways in text mode</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/huggingface.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/huggingface/speech-to-speech"><b>huggingface/speech-to-speech</b></a><br><sub>14.5k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/huggingface.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/huggingface/speech-to-speech"><b>huggingface/speech-to-speech</b></a><br><sub>15k stars</sub></td>
 <td><code>open</code> <a href="https://github.com/huggingface/speech-to-speech/pull/963">#963</a> Keep all currency signs in text sent to TTS</td>
 </tr>
 <tr>
@@ -99,7 +99,7 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <td><code>open</code> <a href="https://github.com/espeak-ng/espeak-ng/pull/2724">#2724</a> tr: read ordinal numbers (&quot;3. taksit&quot; -&gt; üçüncü taksit)</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/gradio-app.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/gradio-app/fastrtc"><b>gradio-app/fastrtc</b></a><br><sub>4.6k stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/gradio-app.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/gradio-app/fastrtc"><b>gradio-app/fastrtc</b></a><br><sub>4.7k stars</sub></td>
 <td><code>open</code> <a href="https://github.com/gradio-app/fastrtc/pull/455">#455</a> ReplyOnPause: stop the reply when the user starts talking, not when they stop</td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@ Turkish phone calls, and [turkce-cevap](https://github.com/dorukdumlu/turkce-cev
 <td><code>open</code> <a href="https://github.com/NVIDIA/NeMo-text-processing/pull/547">#547</a> Add Turkish text normalization (tr)</td>
 </tr>
 <tr>
-<td valign="top" width="230"><img src="https://github.com/wikimedia.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/wikimedia/sentencex"><b>wikimedia/sentencex</b></a><br><sub>150 stars</sub></td>
+<td valign="top" width="230"><img src="https://github.com/wikimedia.png?size=40" width="20" height="20" align="top"> <a href="https://github.com/wikimedia/sentencex"><b>wikimedia/sentencex</b></a><br><sub>151 stars</sub></td>
 <td><code>merged</code> <a href="https://github.com/wikimedia/sentencex/pull/97">#97</a> Keep a markdown emphasis closer with the sentence it closes<br>
 <code>merged</code> <a href="https://github.com/wikimedia/sentencex/pull/96">#96</a> Keep a word-initial apostrophe with the sentence it starts<br>
 <code>merged</code> <a href="https://github.com/wikimedia/sentencex/pull/91">#91</a> Resolve BCP 47 codes with a region or other subtag to the base language<br>
